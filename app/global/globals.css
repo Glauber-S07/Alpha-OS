@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none; /* Esconde no Chrome, Safari e Edge */
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;  /* Esconde no IE e Edge clássico */
+    scrollbar-width: none;  /* Esconde no Firefox */
+  }
+}
+.seu-container {
+  scrollbar-gutter: stable;
+}
